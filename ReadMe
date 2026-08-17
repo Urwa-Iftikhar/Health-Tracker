@@ -1,0 +1,153 @@
+# Personal Health Tracker
+
+A Python-based desktop application for tracking daily calories, water intake, and weight. The application provides a simple graphical interface for adding health records, viewing saved records, generating summaries, and displaying basic rule-based diet suggestions.
+
+## Features
+
+* Add daily health records
+* Track calorie intake
+* Track water intake
+* Track weight
+* Store records locally using SQLite
+* View all saved health records
+* Generate a summary of the latest 5 records
+* Calculate average calories, water intake, and weight
+* Display basic diet suggestions based on calorie and water intake
+* Clear all stored records
+* Input validation and error handling
+* Simple graphical user interface using Tkinter
+
+## Technologies Used
+
+* Python
+* Tkinter
+* SQLite
+* Object-Oriented Programming
+* SQL
+* Input Validation
+
+## How It Works
+
+The user enters:
+
+* Date
+* Calories
+* Water intake in milliliters
+* Weight in kilograms
+
+After entering the information, the application validates the numeric values and stores the record in a local SQLite database.
+
+### Add Record
+
+Adds a new health record to the database after validating the entered values.
+
+### View Records
+
+Displays all saved health records, with the latest records shown first.
+
+### Show Summary & Diet Plan
+
+The application retrieves the latest five records and calculates:
+
+* Average calorie intake
+* Average water intake
+* Average weight
+* Number of records
+
+It also provides basic rule-based suggestions according to calorie and water intake.
+
+### Clear All Records
+
+Allows the user to delete all stored health records after confirmation.
+
+## Database
+
+The application uses SQLite for local data storage.
+
+The database contains a `health` table with the following fields:
+
+| Field      | Type    | Description                 |
+| ---------- | ------- | --------------------------- |
+| `id`       | INTEGER | Unique record ID            |
+| `date`     | TEXT    | Record date                 |
+| `calories` | REAL    | Calorie intake              |
+| `water`    | REAL    | Water intake in milliliters |
+| `weight`   | REAL    | Weight in kilograms         |
+
+The `health.db` file is automatically created when the application runs.
+
+## Project Structure
+
+```text
+Health-Tracker/
+│
+├── health_tracker.py
+├── README.md
+└── .gitignore
+```
+
+## Requirements
+
+This project uses Python's standard library, so no external packages are required.
+
+The application uses:
+
+* `tkinter`
+* `sqlite3`
+* `os`
+* `datetime`
+
+## How to Run
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/YOUR-USERNAME/Health-Tracker.git
+```
+
+### 2. Navigate to the Project Directory
+
+```bash
+cd Health-Tracker
+```
+
+### 3. Run the Application
+
+```bash
+python health_tracker.py
+```
+
+The `health.db` database will be created automatically when the application runs.
+
+## Input Validation
+
+The application validates the entered values before storing them.
+
+* Calories must be greater than zero.
+* Water intake must be greater than zero.
+* Weight must be greater than zero.
+* Numeric fields must contain valid numeric values.
+
+Invalid input displays an error message and is not stored.
+
+## Future Improvements
+
+* Add health data visualization and charts
+* Add BMI calculation
+* Add CSV export functionality
+* Add improved date validation
+* Add weekly and monthly health reports
+* Add more detailed health analytics
+* Improve personalized recommendations
+* Add user authentication
+
+## Disclaimer
+
+This project is developed for educational and basic health-tracking purposes. The diet suggestions are simple rule-based suggestions and should not be considered professional medical or nutritional advice.
+
+## Author
+
+**Urwa Iftikhar**
+
+BS Software Engineering Student
+University of Sargodha
